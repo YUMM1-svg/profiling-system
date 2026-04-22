@@ -1,0 +1,34 @@
+{
+  "_pdf-BplMtiE-.js": {
+    "file": "assets/pdf-BplMtiE-.js",
+    "name": "pdf",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "node_modules/xlsx/xlsx.mjs": {
+    "file": "assets/xlsx-D_0l8YDs.js",
+    "name": "xlsx",
+    "src": "node_modules/xlsx/xlsx.mjs",
+    "isDynamicEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-C1j_GEgQ.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-BV9yzaNh.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/xlsx/xlsx.mjs",
+      "_pdf-BplMtiE-.js"
+    ],
+    "css": [
+      "assets/app-IIpFsWw4.css"
+    ]
+  }
+}

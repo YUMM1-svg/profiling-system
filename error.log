@@ -1,0 +1,41 @@
+
+  Dropping all tables  149ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table  16ms DONE
+
+   INFO  Running migrations.  
+
+  0001_01_01_000000_create_users_table  128ms DONE
+  0001_01_01_000001_create_cache_table  88ms DONE
+  0001_01_01_000002_create_jobs_table  102ms DONE
+  2026_03_19_080110_create_programs_table  33ms DONE
+  2026_03_19_080114_create_students_table  37ms DONE
+  2026_03_19_080119_create_faculty_table  40ms DONE
+  2026_03_19_080123_create_academic_contents_table  62ms DONE
+  2026_03_19_080128_create_medical_requests_table  9ms DONE
+  2026_03_19_080133_create_schedules_table  118ms DONE
+  2026_03_19_080137_create_audit_logs_table  67ms DONE
+  2026_03_21_022133_create_sessions_table  2ms FAIL
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[42S01]: Base table or view already exists: 1050 Table 'sessions' already exists (SQL: create table `sessions` (`id` varchar(255) not null, `user_id` bigint unsigned null, `ip_address` varchar(45) null, `user_agent` text null, `payload` longtext not null, `last_activity` int not null) default character set utf8mb4 collate 'utf8mb4_unicode_ci')
+
+  at D:\DOWNLOAD\itew6 profiling system\profiling-system\vendor\laravel\framework\src\Illuminate\Database\Connection.php:760
+    756?         // If an exception occurs when attempting to run a query, we'll format the error
+    757?         // message to include the bindings with SQL, which will make this exception a
+    758?         // lot more helpful to the developer instead of just the database's errors.
+    759?         catch (Exception $e) {
+  ? 760?             throw new QueryException(
+    761?                 $query, $this->prepareBindings($bindings), $e
+    762?             );
+    763?         }
+    764?     }
+
+  1   D:\DOWNLOAD\itew6 profiling system\profiling-system\vendor\laravel\framework\src\Illuminate\Database\Connection.php:545
+      PDOException::("SQLSTATE[42S01]: Base table or view already exists: 1050 Table 'sessions' already exists")
+
+  2   D:\DOWNLOAD\itew6 profiling system\profiling-system\vendor\laravel\framework\src\Illuminate\Database\Connection.php:545
+      PDOStatement::execute()
